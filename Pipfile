@@ -1,0 +1,16 @@
+[[source]]
+url = "https://pypi.org/simple"
+verify_ssl = true
+name = "pypi"
+
+[packages]
+undetected-chromedriver = "*"
+selenium = ">=4.15.0"
+pandas = ">=2.0.0"
+openpyxl = ">=3.1.0"
+setuptools = "*"
+
+[dev-packages]
+
+[requires]
+python_version = "3.12"
